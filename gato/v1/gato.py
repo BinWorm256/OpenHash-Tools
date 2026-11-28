@@ -26,7 +26,6 @@ CATALOG = {
         ("libreoffice", "LibreOffice", "Complete office suite (Writer, Calc, Impress)", "libreoffice-startcenter"),
         ("abiword", "AbiWord", "Fast and lightweight word processor", "abiword"),
         ("gnumeric", "Gnumeric", "Fast and accurate spreadsheet application", "gnumeric"),
-        ("onlyoffice-desktopeditors", "ONLYOFFICE", "Office suite for documents, spreadsheets and slides", "onlyoffice-desktopeditors"),
         ("calligra", "Calligra Suite", "Office and graphic art suite", "calligrawords"),
         ("galculator", "Galculator", "Lightweight scientific and financial calculator", "galculator"),
         ("gnome-calculator", "GNOME Calculator", "Desktop calculator with basic and advanced modes", "gnome-calculator"),
