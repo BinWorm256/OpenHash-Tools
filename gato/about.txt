@@ -1,0 +1,2 @@
+gato is a graphical tool made for OpenHash, maintaining compatibility with Debian and derivatives, requiring Python3, Python3-GI, and sudo
+allows managing package updates and keeping the repository up to date
