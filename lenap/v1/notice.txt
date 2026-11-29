@@ -1,0 +1,1 @@
+# Lenap is built with only tint2 in mind; a configuration menu will be added soon, but it is not yet.
