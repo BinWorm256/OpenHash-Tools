@@ -4,7 +4,7 @@ deb http://deb.devuan.org/merged excalibur-updates main contrib non-free-firmwar
 deb http://deb.devuan.org/merged excalibur-security main contrib non-free-firmware
 
 os.r:
-PRETTY_NAME="OpenHash Linux rc1 Aleph"
+PRETTY_NAME="OpenHash Linux rv1 Aleph"
 NAME="OpenHash Linux"
 VERSION_ID="6"
 VERSION="6 (excalibur)"
